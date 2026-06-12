@@ -76,6 +76,13 @@ document.addEventListener('DOMContentLoaded', () => {
     link.addEventListener('click', closeMenu);
   });
 
+  // Close menu on resize to desktop
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768 && hamburger && hamburger.classList.contains('active')) {
+      closeMenu();
+    }
+  });
+
   // ---- Smooth Scroll ----
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
@@ -446,19 +453,19 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---- Parallax Floating Shapes ----
   const shapes = document.querySelectorAll('.shape');
   
-  if (window.innerWidth > 768) {
-    window.addEventListener('mousemove', (e) => {
-      const x = e.clientX / window.innerWidth;
-      const y = e.clientY / window.innerHeight;
+  window.addEventListener('mousemove', (e) => {
+    if (window.innerWidth <= 768) return;
+    
+    const x = e.clientX / window.innerWidth;
+    const y = e.clientY / window.innerHeight;
 
-      shapes.forEach((shape, i) => {
-        const speed = (i + 1) * 0.5;
-        const dx = (x - 0.5) * speed * 40;
-        const dy = (y - 0.5) * speed * 40;
-        shape.style.transform = `translate(${dx}px, ${dy}px)`;
-      });
-    }, { passive: true });
-  }
+    shapes.forEach((shape, i) => {
+      const speed = (i + 1) * 0.5;
+      const dx = (x - 0.5) * speed * 40;
+      const dy = (y - 0.5) * speed * 40;
+      shape.style.transform = `translate(${dx}px, ${dy}px)`;
+    });
+  }, { passive: true });
 
   // ---- Hero Slider ----
   const heroSlides = document.querySelectorAll('.hero-slide');
@@ -518,6 +525,30 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Start autoplay
     heroAutoplay = setInterval(nextHeroSlide, 5000);
+
+    // Touch swipe support for Hero Slider
+    const heroSection = document.querySelector('.hero');
+    if (heroSection) {
+      let heroTouchStartX = 0;
+      let heroTouchEndX = 0;
+
+      heroSection.addEventListener('touchstart', (e) => {
+        heroTouchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      heroSection.addEventListener('touchend', (e) => {
+        heroTouchEndX = e.changedTouches[0].screenX;
+        const diff = heroTouchStartX - heroTouchEndX;
+        if (Math.abs(diff) > 50) {
+          if (diff > 0) {
+            nextHeroSlide();
+          } else {
+            prevHeroSlide();
+          }
+          resetHeroAutoplay();
+        }
+      }, { passive: true });
+    }
   }
 
   // ---- ESC key closes mobile menu ----
