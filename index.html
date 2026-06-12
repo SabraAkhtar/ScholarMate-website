@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholarMate Consultant - Your Gateway to Global Education</title>
+  <meta name="description" content="ScholarMate Consultant provides the fastest and best consultancy services. From career counseling to university selection and visa assistance, our professionals offer expert guidance.">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="ScholarMate Consultant">
+  <meta property="og:description" content="Your Trusted Education Consultant for Career Counseling, University Selection, and Visa Assistance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.scholarmateconsultant.com/">
+  <meta property="og:site_name" content="ScholarMate Consultant">
+  <meta property="og:image" content="https://www.scholarmateconsultant.com/images/hero_bg_1781247794482.png">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <img src="https://www.scholarmateconsultant.com/wp-content/uploads/2026/04/cropped-Scholarmatewith_logo-scaled-2.png" alt="ScholarMate Logo" class="logo-image" style="height: 70px; width: auto;">
+      </a>
+      
+      <div class="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#destinations" class="nav-link">Destinations</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">Book Consultation</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Light/Dark Mode" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; margin-left: 10px;">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+
+      <div class="hamburger" id="hamburger" role="button" aria-label="Toggle navigation menu" tabindex="0">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </div>
+    </div>
+  </nav>
+  
+  <div class="nav-overlay"></div>
+
+  <main>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-slider">
+      <div class="hero-slide active" data-country="Turkey">
+        <div class="hero-slide-bg" style="background-image: url('images/hero_turkey.png');"></div>
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <span class="hero-slide-badge">🇹🇷 Turkey</span>
+          <h2 class="hero-slide-heading">Discover Turkey</h2>
+          <p class="hero-slide-subtitle">Study in Top Universities</p>
+          <a href="#destinations" class="hero-slide-cta">Explore Universities <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-slide" data-country="Hungary">
+        <div class="hero-slide-bg" style="background-image: url('images/hero_hungary.png');"></div>
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <span class="hero-slide-badge">🇭🇺 Hungary</span>
+          <h2 class="hero-slide-heading">Discover Hungary</h2>
+          <p class="hero-slide-subtitle">Study in Top Universities</p>
+          <a href="#destinations" class="hero-slide-cta">Explore Universities <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-slide" data-country="United Kingdom">
+        <div class="hero-slide-bg" style="background-image: url('images/hero_uk.png');"></div>
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <span class="hero-slide-badge">🇬🇧 United Kingdom</span>
+          <h2 class="hero-slide-heading">Discover United Kingdom</h2>
+          <p class="hero-slide-subtitle">Study in Top Universities</p>
+          <a href="#destinations" class="hero-slide-cta">Explore Universities <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-slide" data-country="Cyprus">
+        <div class="hero-slide-bg" style="background-image: url('images/hero_cyprus.png');"></div>
+        <div class="hero-slide-overlay"></div>
+        <div class="hero-slide-content">
+          <span class="hero-slide-badge">🇨🇾 Cyprus</span>
+          <h2 class="hero-slide-heading">Discover Cyprus</h2>
+          <p class="hero-slide-subtitle">Study in Top Universities</p>
+          <a href="#destinations" class="hero-slide-cta">Explore Universities <span>→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Navigation Arrows -->
+    <button class="hero-arrow hero-arrow-left" id="hero-prev" aria-label="Previous slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <button class="hero-arrow hero-arrow-right" id="hero-next" aria-label="Next slide">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"></polyline></svg>
+    </button>
+
+    <!-- Slider Dots -->
+    <div class="hero-dots" id="hero-dots">
+      <button class="hero-dot active" data-slide="0" aria-label="Go to Turkey"></button>
+      <button class="hero-dot" data-slide="1" aria-label="Go to Hungary"></button>
+      <button class="hero-dot" data-slide="2" aria-label="Go to United Kingdom"></button>
+      <button class="hero-dot" data-slide="3" aria-label="Go to Cyprus"></button>
+    </div>
+
+    <!-- Hero Main Content Overlay -->
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" data-animate="fade-up" data-delay="100">
+          ✨ Premium Education Consultancy
+        </div>
+        <h1 class="hero-title" data-animate="fade-up" data-delay="200">
+          Fastest & Best Company <br>
+          <span class="gradient-text">Get Consultancy Services</span>
+        </h1>
+        <p class="hero-subtitle" data-animate="fade-up" data-delay="300">
+          From career counseling to university selection or even in visa assistance, our professional consultants offer expert guidance. <br>
+          <span class="hero-typed"></span>
+        </p>
+        <div class="hero-buttons" data-animate="fade-up" data-delay="400">
+          <a href="#contact" class="btn btn-primary">
+            Get Started <span class="btn-arrow">→</span>
+          </a>
+          <a href="#services" class="btn btn-secondary">
+            Explore Services
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stats" data-animate="fade-up" data-delay="500">
+        <div class="stat-card">
+          <div class="stat-number" data-target="5000">0</div>
+          <div class="stat-suffix">+</div>
+          <span class="stat-label">Successful Students</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-suffix">+</div>
+          <span class="stat-label">Partner Universities</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="15">0</div>
+          <div class="stat-suffix">+</div>
+          <span class="stat-label">Countries</span>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="99">0</div>
+          <div class="stat-suffix">%</div>
+          <span class="stat-label">Visa Success Rate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image" data-animate="fade-right">
+          <div class="about-img-wrapper">
+            <img src="images/about_img_1781247804915.png" alt="Education Counselor Consulting Student" style="width: 100%; height: 100%; object-fit: cover;" loading="lazy">
+          </div>
+          <div class="about-experience-badge">
+            <span class="exp-number">10+</span>
+            <span class="exp-text">Years of<br>Excellence</span>
+          </div>
+        </div>
+        
+        <div class="about-content" data-animate="fade-left">
+          <div class="section-badge">About ScholarMate</div>
+          <h2 class="section-title">Guiding Your Journey to <span class="gradient-text">Success</span></h2>
+          <p class="about-text">
+            Founded by Hassan, ScholarMate Consultant is a premier education consultancy dedicated to helping students achieve their dreams of studying abroad. We provide expert guidance at every step of your educational journey, ensuring a seamless and successful transition to international universities.
+          </p>
+          
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-check">🎯</div>
+              <div>
+                <h4>Expert Counseling</h4>
+                <p>Personalized career advice tailored to your goals and aspirations.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-check">🤝</div>
+              <div>
+                <h4>End-to-End Support</h4>
+                <p>From university selection to visa processing and travel assistance.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-check">🌟</div>
+              <div>
+                <h4>Trusted Network</h4>
+                <p>Direct partnerships with top-ranked universities worldwide.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-badge">Our Services</div>
+        <h2 class="section-title">We provide a wide range of <span class="gradient-text">Services</span></h2>
+        <p class="section-subtitle">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Suspendisse et justo. Praesent mattis commodo.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card" data-animate="fade-up" data-delay="100">
+          <div class="service-icon service-icon-1">🧭</div>
+          <h3 class="service-title">Career Counseling</h3>
+          <p class="service-description">Professional assessment to help you choose the right career path and academic program based on your strengths.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        
+        <div class="service-card" data-animate="fade-up" data-delay="200">
+          <div class="service-icon service-icon-2">🏫</div>
+          <h3 class="service-title">University Selection</h3>
+          <p class="service-description">Expert guidance in shortlisting and selecting the best universities that match your profile and preferences.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        
+        <div class="service-card" data-animate="fade-up" data-delay="300">
+          <div class="service-icon service-icon-3">✈️</div>
+          <h3 class="service-title">Visa Assistance</h3>
+          <p class="service-description">Complete support in visa application preparation, interview coaching, and documentation review.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        
+        <div class="service-card" data-animate="fade-up" data-delay="400">
+          <div class="service-icon service-icon-4">💰</div>
+          <h3 class="service-title">Scholarship Guidance</h3>
+          <p class="service-description">Assistance in identifying and applying for relevant scholarships and financial aid programs.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        
+        <div class="service-card" data-animate="fade-up" data-delay="500">
+          <div class="service-icon service-icon-5">📝</div>
+          <h3 class="service-title">Test Preparation</h3>
+          <p class="service-description">Guidance and resources for standard exams like IELTS, TOEFL, GRE, and GMAT to secure high scores.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+        
+        <div class="service-card" data-animate="fade-up" data-delay="600">
+          <div class="service-icon service-icon-6">📄</div>
+          <h3 class="service-title">Documentation</h3>
+          <p class="service-description">Help with crafting compelling SOPs, LORs, and organizing all necessary admission documents perfectly.</p>
+          <a href="#contact" class="service-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section class="section countries" id="destinations">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-badge">Top Destinations</div>
+        <h2 class="section-title">Study <span class="gradient-text">Globally</span></h2>
+        <p class="section-subtitle">Explore top education destinations and prestigious universities around the world.</p>
+      </div>
+
+      <div class="countries-grid">
+        <div class="country-card" data-animate="scale-in" data-delay="100">
+          <div class="country-card-bg" style="background-image: url('images/hero_uk.png');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">UK</span>
+            <span class="country-flag">🇬🇧</span>
+            <h3 class="country-name">United Kingdom</h3>
+            <span class="country-universities">20+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="200">
+          <div class="country-card-bg" style="background-image: url('https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">US</span>
+            <span class="country-flag">🇺🇸</span>
+            <h3 class="country-name">United States</h3>
+            <span class="country-universities">35+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="300">
+          <div class="country-card-bg" style="background-image: url('https://images.unsplash.com/photo-1517935706615-2717063c2225?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">CA</span>
+            <span class="country-flag">🇨🇦</span>
+            <h3 class="country-name">Canada</h3>
+            <span class="country-universities">15+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="400">
+          <div class="country-card-bg" style="background-image: url('https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">AU</span>
+            <span class="country-flag">🇦🇺</span>
+            <h3 class="country-name">Australia</h3>
+            <span class="country-universities">12+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="100">
+          <div class="country-card-bg" style="background-image: url('https://images.unsplash.com/photo-1599946347371-68eb71b16afc?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">DE</span>
+            <span class="country-flag">🇩🇪</span>
+            <h3 class="country-name">Germany</h3>
+            <span class="country-universities">10+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="200">
+          <div class="country-card-bg" style="background-image: url('images/card_turkey.png');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">TR</span>
+            <span class="country-flag">🇹🇷</span>
+            <h3 class="country-name">Turkey</h3>
+            <span class="country-universities">8+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="300">
+          <div class="country-card-bg" style="background-image: url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">MY</span>
+            <span class="country-flag">🇲🇾</span>
+            <h3 class="country-name">Malaysia</h3>
+            <span class="country-universities">5+ Universities</span>
+          </div>
+        </div>
+        <div class="country-card" data-animate="scale-in" data-delay="400">
+          <div class="country-card-bg" style="background-image: url('https://images.unsplash.com/photo-1549918864-48ac978761a4?q=80&w=800&auto=format&fit=crop');"></div>
+          <div class="country-card-overlay"></div>
+          <div class="country-card-content">
+            <span class="country-code">IE</span>
+            <span class="country-flag">🇮🇪</span>
+            <h3 class="country-name">Ireland</h3>
+            <span class="country-universities">6+ Universities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-badge">How It Works</div>
+        <h2 class="section-title">Your Path to <span class="gradient-text">Enrollment</span></h2>
+        <p class="section-subtitle">We follow a streamlined 4-step process to ensure your study abroad journey is successful.</p>
+      </div>
+
+      <div class="timeline" data-animate="fade-up">
+        <div class="timeline-progress"></div>
+        
+        <div class="timeline-step">
+          <div class="step-number">1</div>
+          <span class="step-icon">💬</span>
+          <h3 class="step-title">Free Consultation</h3>
+          <p class="step-description">Discuss your goals, background, and budget with our expert counselors.</p>
+        </div>
+        
+        <div class="timeline-step">
+          <div class="step-number">2</div>
+          <span class="step-icon">📋</span>
+          <h3 class="step-title">University Selection</h3>
+          <p class="step-description">We shortlist the best universities and programs tailored to your profile.</p>
+        </div>
+        
+        <div class="timeline-step">
+          <div class="step-number">3</div>
+          <span class="step-icon">📝</span>
+          <h3 class="step-title">Application Process</h3>
+          <p class="step-description">We assist with SOPs, LORs, and submit flawless applications on your behalf.</p>
+        </div>
+        
+        <div class="timeline-step">
+          <div class="step-number">4</div>
+          <span class="step-icon">🛂</span>
+          <h3 class="step-title">Visa & Departure</h3>
+          <p class="step-description">Complete visa assistance, interview prep, and pre-departure briefings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-badge">Student Reviews</div>
+        <h2 class="section-title">Success <span class="gradient-text">Stories</span></h2>
+        <p class="section-subtitle">Hear what our successful students have to say about their experience with ScholarMate.</p>
+      </div>
+
+      <div class="testimonial-carousel" data-animate="fade-up">
+        <div class="testimonial-track">
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="testimonial-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <p class="testimonial-text">"ScholarMate made my dream of studying in the UK a reality. Their team guided me through the entire process, from selecting the right university to getting my visa approved without any hassle. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">A</div>
+                <div class="author-info">
+                  <h4 class="author-name">Ali Khan</h4>
+                  <span class="author-university">University of Manchester, UK</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="testimonial-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <p class="testimonial-text">"The counseling I received was exceptional. They helped me secure a 50% scholarship for my Master's degree. The documentation team was very thorough and professional."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">S</div>
+                <div class="author-info">
+                  <h4 class="author-name">Sara Ahmed</h4>
+                  <span class="author-university">University of Toronto, Canada</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="testimonial-inner">
+              <div class="testimonial-rating">
+                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+              </div>
+              <p class="testimonial-text">"I was worried about my visa interview, but ScholarMate's mock interview sessions prepared me perfectly. I got my Australian student visa approved in record time!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">U</div>
+                <div class="author-info">
+                  <h4 class="author-name">Usman Tariq</h4>
+                  <span class="author-university">Monash University, Australia</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="carousel-dots">
+          <button class="carousel-dot active" aria-label="Go to slide 1"></button>
+          <button class="carousel-dot" aria-label="Go to slide 2"></button>
+          <button class="carousel-dot" aria-label="Go to slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-badge">Common Questions</div>
+        <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+      </div>
+
+      <div class="faq-list" data-animate="fade-up">
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you charge for the initial consultation?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              No, our initial consultation is completely free of charge. We believe in understanding your profile and goals first before suggesting any customized service plans.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            Which countries do you provide services for?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We provide consultancy services for top educational destinations including the USA, UK, Canada, Australia, Germany, Turkey, Ireland, and Malaysia. Our partner network spans globally.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you help with scholarship applications?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Yes! We actively help our students identify merit-based, need-based, and university-specific scholarships. We guide you on how to strengthen your profile to maximize your chances of receiving financial aid.
+            </div>
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <button class="faq-question">
+            What is your visa success rate?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              We maintain an impressive visa success rate of over 99%. Our dedicated visa experts meticulously review all your documentation and prepare you thoroughly for any visa interviews.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <div class="section-badge">Contact Us</div>
+        <h2 class="section-title">Contact for Premium <span class="gradient-text">Business Services</span></h2>
+        <p class="section-subtitle">Request Free Consultation. Get In Touch Reach Us.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-form-wrapper" data-animate="fade-right">
+          <form class="contact-form" id="contact-form">
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY_HERE">
+            <h3 class="form-title">Send us a message</h3>
+            <p class="form-subtitle">Fill out the form below and we will get back to you shortly.</p>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="form-name">Full Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="form-email">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="john@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="form-phone">Phone Number</label>
+                <input type="tel" id="form-phone" class="form-input" placeholder="+1 234 567 8900" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="form-service">Interested Service</label>
+                <select id="form-service" class="form-select">
+                  <option value="consultation">Free Consultation</option>
+                  <option value="admission">University Admission</option>
+                  <option value="visa">Visa Assistance</option>
+                  <option value="scholarship">Scholarship Guidance</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="form-message-input">Message</label>
+              <textarea id="form-message-input" class="form-textarea" placeholder="Tell us about your educational goals..." required></textarea>
+            </div>
+            
+            <button type="submit" class="form-submit">Send Message ✉️</button>
+            <div id="form-message" class="form-message"></div>
+          </form>
+        </div>
+        
+        <div class="contact-info" data-animate="fade-left">
+          <div class="contact-info-header">
+            <h3>Contact Information</h3>
+            <p>Our friendly team would love to hear from you.</p>
+          </div>
+          
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4 class="info-title">Call Us Toll Free</h4>
+              <p class="info-text"><a href="tel:1-234-5678-912">1-234-5678-912</a></p>
+            </div>
+          </div>
+          
+          <div class="info-card">
+            <div class="info-icon">📧</div>
+            <div>
+              <h4 class="info-title">Email Us</h4>
+              <p class="info-text"><a href="mailto:info@scholarmateconsultant.com">info@scholarmateconsultant.com</a></p>
+            </div>
+          </div>
+          
+          <div class="info-card">
+            <div class="info-icon">🏢</div>
+            <div>
+              <h4 class="info-title">Visit Our Office</h4>
+              <p class="info-text">123 Education Street, Global City, <br> World Plaza, 45678</p>
+            </div>
+          </div>
+          
+          <div class="contact-social">
+            <a href="https://facebook.com/scholarmateconsultant" target="_blank" class="social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://instagram.com/scholarmateconsultant" target="_blank" class="social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://linkedin.com/company/scholarmateconsultant" target="_blank" class="social-icon" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://twitter.com/scholarmate" target="_blank" class="social-icon" aria-label="Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://wa.me/12345678912" target="_blank" class="social-icon" aria-label="WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col" data-animate="fade-up" data-delay="100">
+          <a href="#" class="footer-logo">
+            <img src="https://www.scholarmateconsultant.com/wp-content/uploads/2026/04/cropped-Scholarmatewith_logo-scaled-2.png" alt="ScholarMate Logo" class="logo-image" style="height: 50px; width: auto; filter: drop-shadow(0px 0px 2px rgba(255,255,255,0.8));">
+          </a>
+          <p class="footer-description">
+            Your trusted partner in international education. We guide students to top universities worldwide, ensuring a bright and successful future.
+          </p>
+          <div class="footer-social">
+            <a href="https://facebook.com/scholarmateconsultant" target="_blank" class="footer-social-link" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://instagram.com/scholarmateconsultant" target="_blank" class="footer-social-link" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://linkedin.com/company/scholarmateconsultant" target="_blank" class="footer-social-link" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://twitter.com/scholarmate" target="_blank" class="footer-social-link" aria-label="Twitter">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://wa.me/12345678912" target="_blank" class="footer-social-link" aria-label="WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        
+        <div class="footer-col" data-animate="fade-up" data-delay="200">
+          <h4 class="footer-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="#home" class="footer-link">Home</a>
+            <a href="#about" class="footer-link">About Us</a>
+            <a href="#destinations" class="footer-link">Destinations</a>
+            <a href="#testimonials" class="footer-link">Testimonials</a>
+            <a href="#contact" class="footer-link">Contact Us</a>
+          </div>
+        </div>
+        
+        <div class="footer-col" data-animate="fade-up" data-delay="300">
+          <h4 class="footer-title">Our Services</h4>
+          <div class="footer-links">
+            <a href="#services" class="footer-link">Career Counseling</a>
+            <a href="#services" class="footer-link">University Selection</a>
+            <a href="#services" class="footer-link">Visa Assistance</a>
+            <a href="#services" class="footer-link">Scholarship Guidance</a>
+            <a href="#services" class="footer-link">Test Preparation</a>
+          </div>
+        </div>
+        
+        <div class="footer-col" data-animate="fade-up" data-delay="400">
+          <h4 class="footer-title">Newsletter</h4>
+          <p class="newsletter-text">Subscribe to our newsletter for the latest updates on university admissions and scholarships.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+            <input type="email" class="newsletter-input" placeholder="Your email address" required>
+            <button type="submit" class="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ScholarMate Consultant. All rights reserved. Designed with ❤️ for students.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
